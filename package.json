@@ -7,6 +7,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
+    "tunnel": "pnpx localtunnel -p 5173 -s wallet-ui-mobile",
     "preview": "vite preview"
   },
   "description": "React+Vite, Tailwind, gill (based on @solana/kit), Wallet UI",
@@ -60,6 +61,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.4.0",
+    "localtunnel": "^2.0.2",
     "prettier": "^3.6.2",
     "typescript": "~5.9.2",
     "typescript-eslint": "^8.44.0",

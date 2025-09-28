@@ -16,4 +16,8 @@ export default defineConfig({
       root: resolve(__dirname),
     }),
   ],
+  server: {
+    allowedHosts: ['localhost', 'wallet-ui-mobile.loca.lt'],
+    host: '0.0.0.0',
+  },
 })
